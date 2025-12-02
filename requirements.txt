@@ -1,5 +1,6 @@
 streamlit
 joblib
 scikit-learn
-numpy
+numpy <= 2.0.0
 pandas
+tensorflow
